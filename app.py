@@ -17,7 +17,7 @@ HTML = """
 </head>
 <body>
   <div class="box">
-    <h2>📝 Task Manager</h2>
+    <h2> Task Manager</h2>
     <form method="post">
       <input name="task" placeholder="Enter task" required>
       <button>Add</button>
